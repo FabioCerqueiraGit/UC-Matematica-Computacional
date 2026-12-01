@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Maceió,,57,1,
+cidade,Arapiraca,,65,1,
+cidade,Palmeira dos Índios,,61,1,
+cidade,Penedo,,90,0,
+cidade,Delmiro Gouveia,,17,0,
+cidade,União dos Palmares,,58,0,
+ligacao,Maceió,Arapiraca,,,60
+ligacao,Arapiraca,Palmeira dos Índios,,,58
+ligacao,Palmeira dos Índios,Penedo,,,35
+ligacao,Penedo,Delmiro Gouveia,,,92
+ligacao,Delmiro Gouveia,União dos Palmares,,,34
+ligacao,Maceió,Palmeira dos Índios,,,34
+ligacao,Maceió,Delmiro Gouveia,,,74
+ligacao,Palmeira dos Índios,União dos Palmares,,,29

@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Vitória,,92,1,
+cidade,Linhares,,44,1,
+cidade,Cachoeiro de Itapemirim,,42,1,
+cidade,Colatina,,52,0,
+cidade,Guarapari,,24,0,
+cidade,São Mateus,,79,0,
+ligacao,Vitória,Linhares,,,91
+ligacao,Linhares,Cachoeiro de Itapemirim,,,88
+ligacao,Cachoeiro de Itapemirim,Colatina,,,43
+ligacao,Colatina,Guarapari,,,47
+ligacao,Guarapari,São Mateus,,,47
+ligacao,Vitória,Cachoeiro de Itapemirim,,,59
+ligacao,Vitória,Guarapari,,,97
+ligacao,Cachoeiro de Itapemirim,São Mateus,,,95

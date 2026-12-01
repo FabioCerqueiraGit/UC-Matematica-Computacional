@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Cuiabá,,57,1,
+cidade,Rondonópolis,,73,1,
+cidade,Sinop,,92,1,
+cidade,Sorriso,,20,0,
+cidade,Tangará da Serra,,98,0,
+cidade,Barra do Garças,,30,0,
+ligacao,Cuiabá,Rondonópolis,,,88
+ligacao,Rondonópolis,Sinop,,,91
+ligacao,Sinop,Sorriso,,,37
+ligacao,Sorriso,Tangará da Serra,,,40
+ligacao,Tangará da Serra,Barra do Garças,,,63
+ligacao,Cuiabá,Sinop,,,83
+ligacao,Rondonópolis,Tangará da Serra,,,36
+ligacao,Sinop,Barra do Garças,,,52

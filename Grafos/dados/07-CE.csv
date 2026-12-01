@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Fortaleza,,46,1,
+cidade,Sobral,,53,1,
+cidade,Juazeiro do Norte,,15,1,
+cidade,Iguatu,,37,0,
+cidade,Crateús,,51,0,
+cidade,Quixadá,,109,0,
+ligacao,Fortaleza,Sobral,,,56
+ligacao,Sobral,Juazeiro do Norte,,,82
+ligacao,Juazeiro do Norte,Iguatu,,,89
+ligacao,Iguatu,Crateús,,,69
+ligacao,Crateús,Quixadá,,,87
+ligacao,Fortaleza,Juazeiro do Norte,,,46
+ligacao,Sobral,Crateús,,,59
+ligacao,Juazeiro do Norte,Quixadá,,,77

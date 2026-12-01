@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Rio Branco,,79,1,
+cidade,Cruzeiro do Sul,,62,1,
+cidade,Sena Madureira,,78,1,
+cidade,Tarauacá,,78,0,
+cidade,Feijó,,12,0,
+cidade,Brasiléia,,50,0,
+ligacao,Rio Branco,Cruzeiro do Sul,,,29
+ligacao,Cruzeiro do Sul,Sena Madureira,,,53
+ligacao,Sena Madureira,Tarauacá,,,72
+ligacao,Tarauacá,Feijó,,,80
+ligacao,Feijó,Brasiléia,,,96
+ligacao,Rio Branco,Sena Madureira,,,96
+ligacao,Cruzeiro do Sul,Feijó,,,93
+ligacao,Sena Madureira,Brasiléia,,,45

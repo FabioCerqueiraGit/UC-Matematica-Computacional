@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Rio de Janeiro,,16,1,
+cidade,Niterói,,41,1,
+cidade,Campos dos Goytacazes,,105,1,
+cidade,Petrópolis,,27,0,
+cidade,Volta Redonda,,14,0,
+cidade,Macaé,,63,0,
+ligacao,Rio de Janeiro,Niterói,,,79
+ligacao,Niterói,Campos dos Goytacazes,,,78
+ligacao,Campos dos Goytacazes,Petrópolis,,,27
+ligacao,Petrópolis,Volta Redonda,,,96
+ligacao,Volta Redonda,Macaé,,,50
+ligacao,Rio de Janeiro,Campos dos Goytacazes,,,54
+ligacao,Niterói,Volta Redonda,,,84
+ligacao,Campos dos Goytacazes,Macaé,,,33

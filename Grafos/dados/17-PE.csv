@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Recife,,80,1,
+cidade,Caruaru,,104,1,
+cidade,Petrolina,,12,1,
+cidade,Garanhuns,,31,0,
+cidade,Arcoverde,,80,0,
+cidade,Goiana,,31,0,
+ligacao,Recife,Caruaru,,,33
+ligacao,Caruaru,Petrolina,,,79
+ligacao,Petrolina,Garanhuns,,,65
+ligacao,Garanhuns,Arcoverde,,,48
+ligacao,Arcoverde,Goiana,,,61
+ligacao,Recife,Petrolina,,,36
+ligacao,Caruaru,Arcoverde,,,37
+ligacao,Petrolina,Goiana,,,33

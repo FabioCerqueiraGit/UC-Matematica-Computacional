@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Florianópolis,,28,1,
+cidade,Joinville,,88,1,
+cidade,Chapecó,,62,1,
+cidade,Blumenau,,35,0,
+cidade,Lages,,84,0,
+cidade,Criciúma,,114,0,
+ligacao,Florianópolis,Joinville,,,78
+ligacao,Joinville,Chapecó,,,86
+ligacao,Chapecó,Blumenau,,,64
+ligacao,Blumenau,Lages,,,69
+ligacao,Lages,Criciúma,,,53
+ligacao,Florianópolis,Chapecó,,,77
+ligacao,Joinville,Lages,,,99
+ligacao,Chapecó,Criciúma,,,75

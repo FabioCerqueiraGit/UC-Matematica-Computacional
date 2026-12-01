@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Aracaju,,41,1,
+cidade,Itabaiana,,46,1,
+cidade,Lagarto,,33,1,
+cidade,Estância,,81,0,
+cidade,Propriá,,86,0,
+cidade,Nossa Senhora da Glória,,100,0,
+ligacao,Aracaju,Itabaiana,,,77
+ligacao,Itabaiana,Lagarto,,,59
+ligacao,Lagarto,Estância,,,85
+ligacao,Estância,Propriá,,,82
+ligacao,Propriá,Nossa Senhora da Glória,,,77
+ligacao,Aracaju,Lagarto,,,60
+ligacao,Aracaju,Propriá,,,85
+ligacao,Lagarto,Nossa Senhora da Glória,,,82

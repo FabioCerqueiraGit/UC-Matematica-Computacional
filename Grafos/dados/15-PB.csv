@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,João Pessoa,,62,1,
+cidade,Campina Grande,,63,1,
+cidade,Patos,,67,1,
+cidade,Sousa,,32,0,
+cidade,Guarabira,,43,0,
+cidade,Cajazeiras,,79,0,
+ligacao,João Pessoa,Campina Grande,,,70
+ligacao,Campina Grande,Patos,,,94
+ligacao,Patos,Sousa,,,27
+ligacao,Sousa,Guarabira,,,95
+ligacao,Guarabira,Cajazeiras,,,66
+ligacao,João Pessoa,Patos,,,48
+ligacao,Campina Grande,Guarabira,,,53
+ligacao,Patos,Cajazeiras,,,58

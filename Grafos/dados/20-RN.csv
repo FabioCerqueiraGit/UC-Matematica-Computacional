@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Natal,,70,1,
+cidade,Mossoró,,81,1,
+cidade,Caicó,,21,1,
+cidade,Assú,,96,0,
+cidade,Currais Novos,,71,0,
+cidade,Santa Cruz,,34,0,
+ligacao,Natal,Mossoró,,,38
+ligacao,Mossoró,Caicó,,,66
+ligacao,Caicó,Assú,,,65
+ligacao,Assú,Currais Novos,,,72
+ligacao,Currais Novos,Santa Cruz,,,46
+ligacao,Natal,Caicó,,,59
+ligacao,Natal,Currais Novos,,,93
+ligacao,Caicó,Santa Cruz,,,43

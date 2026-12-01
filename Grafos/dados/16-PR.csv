@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Curitiba,,106,1,
+cidade,Londrina,,45,1,
+cidade,Maringá,,41,1,
+cidade,Cascavel,,57,0,
+cidade,Ponta Grossa,,87,0,
+cidade,Guarapuava,,61,0,
+ligacao,Curitiba,Londrina,,,29
+ligacao,Londrina,Maringá,,,45
+ligacao,Maringá,Cascavel,,,77
+ligacao,Cascavel,Ponta Grossa,,,67
+ligacao,Ponta Grossa,Guarapuava,,,82
+ligacao,Curitiba,Maringá,,,51
+ligacao,Curitiba,Ponta Grossa,,,40
+ligacao,Maringá,Guarapuava,,,38

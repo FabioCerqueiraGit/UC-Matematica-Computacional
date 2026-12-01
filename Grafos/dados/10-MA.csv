@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,São Luís,,22,1,
+cidade,Imperatriz,,72,1,
+cidade,Caxias,,43,1,
+cidade,Bacabal,,42,0,
+cidade,Balsas,,78,0,
+cidade,Pinheiro,,55,0,
+ligacao,São Luís,Imperatriz,,,39
+ligacao,Imperatriz,Caxias,,,44
+ligacao,Caxias,Bacabal,,,98
+ligacao,Bacabal,Balsas,,,41
+ligacao,Balsas,Pinheiro,,,41
+ligacao,São Luís,Caxias,,,83
+ligacao,São Luís,Balsas,,,68
+ligacao,Caxias,Pinheiro,,,39

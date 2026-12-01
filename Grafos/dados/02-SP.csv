@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,São Paulo,,64,1,
+cidade,Campinas,,60,1,
+cidade,Ribeirão Preto,,99,1,
+cidade,Santos,,33,0,
+cidade,Bauru,,22,0,
+cidade,Sorocaba,,29,0,
+ligacao,São Paulo,Campinas,,,85
+ligacao,Campinas,Ribeirão Preto,,,92
+ligacao,Ribeirão Preto,Santos,,,68
+ligacao,Santos,Bauru,,,69
+ligacao,Bauru,Sorocaba,,,93
+ligacao,São Paulo,Ribeirão Preto,,,50
+ligacao,São Paulo,Bauru,,,65
+ligacao,Ribeirão Preto,Sorocaba,,,26

@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Belém,,80,1,
+cidade,Santarém,,97,1,
+cidade,Marabá,,82,1,
+cidade,Altamira,,92,0,
+cidade,Castanhal,,51,0,
+cidade,Parauapebas,,52,0,
+ligacao,Belém,Santarém,,,72
+ligacao,Santarém,Marabá,,,37
+ligacao,Marabá,Altamira,,,70
+ligacao,Altamira,Castanhal,,,38
+ligacao,Castanhal,Parauapebas,,,74
+ligacao,Belém,Marabá,,,28
+ligacao,Belém,Castanhal,,,35
+ligacao,Marabá,Parauapebas,,,47

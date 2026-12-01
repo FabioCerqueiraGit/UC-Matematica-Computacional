@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Teresina,,91,1,
+cidade,Parnaíba,,68,1,
+cidade,Picos,,89,1,
+cidade,Floriano,,72,0,
+cidade,Piripiri,,41,0,
+cidade,Oeiras,,17,0,
+ligacao,Teresina,Parnaíba,,,74
+ligacao,Parnaíba,Picos,,,39
+ligacao,Picos,Floriano,,,36
+ligacao,Floriano,Piripiri,,,45
+ligacao,Piripiri,Oeiras,,,85
+ligacao,Teresina,Picos,,,79
+ligacao,Teresina,Piripiri,,,57
+ligacao,Picos,Oeiras,,,28

@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Belo Horizonte,,77,1,
+cidade,Uberlândia,,69,1,
+cidade,Juiz de Fora,,20,1,
+cidade,Montes Claros,,92,0,
+cidade,Divinópolis,,25,0,
+cidade,Ipatinga,,34,0,
+ligacao,Belo Horizonte,Uberlândia,,,30
+ligacao,Uberlândia,Juiz de Fora,,,60
+ligacao,Juiz de Fora,Montes Claros,,,69
+ligacao,Montes Claros,Divinópolis,,,28
+ligacao,Divinópolis,Ipatinga,,,39
+ligacao,Belo Horizonte,Juiz de Fora,,,70
+ligacao,Uberlândia,Divinópolis,,,71
+ligacao,Juiz de Fora,Ipatinga,,,60

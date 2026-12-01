@@ -1,0 +1,15 @@
+tipo,cidade,destino,demanda,candidata,minutos
+cidade,Palmas,,32,1,
+cidade,Araguaína,,94,1,
+cidade,Gurupi,,45,1,
+cidade,Porto Nacional,,69,0,
+cidade,Paraíso do Tocantins,,20,0,
+cidade,Colinas do Tocantins,,109,0,
+ligacao,Palmas,Araguaína,,,65
+ligacao,Araguaína,Gurupi,,,89
+ligacao,Gurupi,Porto Nacional,,,73
+ligacao,Porto Nacional,Paraíso do Tocantins,,,80
+ligacao,Paraíso do Tocantins,Colinas do Tocantins,,,91
+ligacao,Palmas,Gurupi,,,50
+ligacao,Araguaína,Paraíso do Tocantins,,,95
+ligacao,Gurupi,Colinas do Tocantins,,,66
