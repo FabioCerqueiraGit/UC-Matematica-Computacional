@@ -5,11 +5,11 @@ cidade,Vitória da Conquista,,12,1,
 cidade,Ilhéus,,56,0,
 cidade,Barreiras,,110,0,
 cidade,Juazeiro,,73,0,
-ligacao,Salvador,Feira de Santana,,,83
-ligacao,Feira de Santana,Vitória da Conquista,,,62
-ligacao,Vitória da Conquista,Ilhéus,,,36
-ligacao,Ilhéus,Barreiras,,,50
-ligacao,Barreiras,Juazeiro,,,65
-ligacao,Salvador,Vitória da Conquista,,,62
-ligacao,Feira de Santana,Barreiras,,,43
-ligacao,Vitória da Conquista,Juazeiro,,,29
+ligacao,Salvador,Feira de Santana,,,98
+ligacao,Feira de Santana,Vitória da Conquista,,,395
+ligacao,Vitória da Conquista,Ilhéus,,,260
+ligacao,Ilhéus,Barreiras,,,850
+ligacao,Barreiras,Juazeiro,,,801
+ligacao,Salvador,Vitória da Conquista,,,487
+ligacao,Feira de Santana,Barreiras,,,626
+ligacao,Vitória da Conquista,Juazeiro,,,702

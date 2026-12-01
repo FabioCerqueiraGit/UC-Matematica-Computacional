@@ -8,4 +8,4 @@ Materiais de aula · UNIFACS · Professor Fábio Cerqueira
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FabioCerqueiraGit/UC-Matematica-Computacional/blob/main/Grafos/atividade-duplas.ipynb)
 
-Cada dupla recebe um estado. As cidades são reais; as ligações, os tempos e os volumes de pedidos são simulados.
+Cada dupla recebe um estado. As cidades são reais e os tempos são estimativas de carro por estrada. Os volumes de pedidos são simulados.

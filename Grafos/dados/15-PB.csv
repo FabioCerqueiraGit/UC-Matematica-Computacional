@@ -5,11 +5,11 @@ cidade,Patos,,67,1,
 cidade,Sousa,,32,0,
 cidade,Guarabira,,43,0,
 cidade,Cajazeiras,,79,0,
-ligacao,João Pessoa,Campina Grande,,,70
-ligacao,Campina Grande,Patos,,,94
-ligacao,Patos,Sousa,,,27
-ligacao,Sousa,Guarabira,,,95
-ligacao,Guarabira,Cajazeiras,,,66
-ligacao,João Pessoa,Patos,,,48
-ligacao,Campina Grande,Guarabira,,,53
-ligacao,Patos,Cajazeiras,,,58
+ligacao,João Pessoa,Campina Grande,,,120
+ligacao,Campina Grande,Patos,,,181
+ligacao,Patos,Sousa,,,138
+ligacao,Sousa,Guarabira,,,371
+ligacao,Guarabira,Cajazeiras,,,404
+ligacao,João Pessoa,Patos,,,300
+ligacao,Campina Grande,Guarabira,,,86
+ligacao,Patos,Cajazeiras,,,171

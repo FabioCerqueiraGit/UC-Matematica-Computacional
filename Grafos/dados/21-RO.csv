@@ -5,11 +5,11 @@ cidade,Vilhena,,29,1,
 cidade,Ariquemes,,74,0,
 cidade,Cacoal,,87,0,
 cidade,Jaru,,56,0,
-ligacao,Porto Velho,Ji-Paraná,,,32
-ligacao,Ji-Paraná,Vilhena,,,44
-ligacao,Vilhena,Ariquemes,,,80
-ligacao,Ariquemes,Cacoal,,,79
-ligacao,Cacoal,Jaru,,,41
-ligacao,Porto Velho,Vilhena,,,43
-ligacao,Ji-Paraná,Cacoal,,,47
-ligacao,Vilhena,Jaru,,,60
+ligacao,Porto Velho,Ji-Paraná,,,371
+ligacao,Ji-Paraná,Vilhena,,,319
+ligacao,Vilhena,Ariquemes,,,495
+ligacao,Ariquemes,Cacoal,,,280
+ligacao,Cacoal,Jaru,,,189
+ligacao,Porto Velho,Vilhena,,,680
+ligacao,Ji-Paraná,Cacoal,,,104
+ligacao,Vilhena,Jaru,,,403

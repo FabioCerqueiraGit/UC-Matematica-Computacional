@@ -5,11 +5,11 @@ cidade,Sena Madureira,,78,1,
 cidade,Tarauacá,,78,0,
 cidade,Feijó,,12,0,
 cidade,Brasiléia,,50,0,
-ligacao,Rio Branco,Cruzeiro do Sul,,,29
-ligacao,Cruzeiro do Sul,Sena Madureira,,,53
-ligacao,Sena Madureira,Tarauacá,,,72
-ligacao,Tarauacá,Feijó,,,80
-ligacao,Feijó,Brasiléia,,,96
-ligacao,Rio Branco,Sena Madureira,,,96
-ligacao,Cruzeiro do Sul,Feijó,,,93
-ligacao,Sena Madureira,Brasiléia,,,45
+ligacao,Rio Branco,Cruzeiro do Sul,,,568
+ligacao,Cruzeiro do Sul,Sena Madureira,,,461
+ligacao,Sena Madureira,Tarauacá,,,254
+ligacao,Tarauacá,Feijó,,,50
+ligacao,Feijó,Brasiléia,,,542
+ligacao,Rio Branco,Sena Madureira,,,115
+ligacao,Cruzeiro do Sul,Feijó,,,258
+ligacao,Sena Madureira,Brasiléia,,,341

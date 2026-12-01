@@ -1,15 +1,15 @@
 tipo,cidade,destino,demanda,candidata,minutos
 cidade,Manaus,,68,1,
 cidade,Itacoatiara,,78,1,
-cidade,Parintins,,37,1,
+cidade,Rio Preto da Eva,,37,1,
 cidade,Manacapuru,,71,0,
-cidade,Tefé,,93,0,
-cidade,Coari,,50,0,
-ligacao,Manaus,Itacoatiara,,,34
-ligacao,Itacoatiara,Parintins,,,68
-ligacao,Parintins,Manacapuru,,,92
-ligacao,Manacapuru,Tefé,,,41
-ligacao,Tefé,Coari,,,29
-ligacao,Manaus,Parintins,,,83
-ligacao,Manaus,Tefé,,,77
-ligacao,Parintins,Coari,,,27
+cidade,Iranduba,,93,0,
+cidade,Presidente Figueiredo,,50,0,
+ligacao,Manaus,Itacoatiara,,,256
+ligacao,Itacoatiara,Rio Preto da Eva,,,178
+ligacao,Rio Preto da Eva,Manacapuru,,,180
+ligacao,Manacapuru,Iranduba,,,88
+ligacao,Iranduba,Presidente Figueiredo,,,160
+ligacao,Manaus,Rio Preto da Eva,,,87
+ligacao,Manaus,Iranduba,,,39
+ligacao,Rio Preto da Eva,Presidente Figueiredo,,,143

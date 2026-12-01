@@ -5,11 +5,11 @@ cidade,Caracaraí,,101,1,
 cidade,Pacaraima,,29,0,
 cidade,Alto Alegre,,79,0,
 cidade,Mucajaí,,57,0,
-ligacao,Boa Vista,Rorainópolis,,,40
-ligacao,Rorainópolis,Caracaraí,,,97
-ligacao,Caracaraí,Pacaraima,,,75
-ligacao,Pacaraima,Alto Alegre,,,30
-ligacao,Alto Alegre,Mucajaí,,,41
-ligacao,Boa Vista,Caracaraí,,,94
-ligacao,Boa Vista,Alto Alegre,,,25
-ligacao,Caracaraí,Mucajaí,,,88
+ligacao,Boa Vista,Rorainópolis,,,277
+ligacao,Rorainópolis,Caracaraí,,,151
+ligacao,Caracaraí,Pacaraima,,,329
+ligacao,Pacaraima,Alto Alegre,,,262
+ligacao,Alto Alegre,Mucajaí,,,121
+ligacao,Boa Vista,Caracaraí,,,135
+ligacao,Boa Vista,Alto Alegre,,,84
+ligacao,Caracaraí,Mucajaí,,,78

@@ -5,11 +5,11 @@ cidade,Caxias,,43,1,
 cidade,Bacabal,,42,0,
 cidade,Balsas,,78,0,
 cidade,Pinheiro,,55,0,
-ligacao,São Luís,Imperatriz,,,39
-ligacao,Imperatriz,Caxias,,,44
-ligacao,Caxias,Bacabal,,,98
-ligacao,Bacabal,Balsas,,,41
-ligacao,Balsas,Pinheiro,,,41
-ligacao,São Luís,Caxias,,,83
-ligacao,São Luís,Balsas,,,68
-ligacao,Caxias,Pinheiro,,,39
+ligacao,São Luís,Imperatriz,,,566
+ligacao,Imperatriz,Caxias,,,492
+ligacao,Caxias,Bacabal,,,171
+ligacao,Bacabal,Balsas,,,534
+ligacao,Balsas,Pinheiro,,,704
+ligacao,São Luís,Caxias,,,328
+ligacao,São Luís,Balsas,,,710
+ligacao,Caxias,Pinheiro,,,389

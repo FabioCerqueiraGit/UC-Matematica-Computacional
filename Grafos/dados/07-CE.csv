@@ -5,11 +5,11 @@ cidade,Juazeiro do Norte,,15,1,
 cidade,Iguatu,,37,0,
 cidade,Crateús,,51,0,
 cidade,Quixadá,,109,0,
-ligacao,Fortaleza,Sobral,,,56
-ligacao,Sobral,Juazeiro do Norte,,,82
-ligacao,Juazeiro do Norte,Iguatu,,,89
-ligacao,Iguatu,Crateús,,,69
-ligacao,Crateús,Quixadá,,,87
-ligacao,Fortaleza,Juazeiro do Norte,,,46
-ligacao,Sobral,Crateús,,,59
-ligacao,Juazeiro do Norte,Quixadá,,,77
+ligacao,Fortaleza,Sobral,,,213
+ligacao,Sobral,Juazeiro do Norte,,,533
+ligacao,Juazeiro do Norte,Iguatu,,,128
+ligacao,Iguatu,Crateús,,,257
+ligacao,Crateús,Quixadá,,,243
+ligacao,Fortaleza,Juazeiro do Norte,,,454
+ligacao,Sobral,Crateús,,,202
+ligacao,Juazeiro do Norte,Quixadá,,,288

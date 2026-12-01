@@ -10,7 +10,13 @@ Matemática Computacional Aplicada · UNIFACS · Professor Fábio Cerqueira
 2. Abra o notebook pelo botão **Abrir no Colab** acima. Se estiver usando o ZIP, vá em **Arquivo → Fazer upload de notebook** e selecione `atividade-duplas.ipynb`. Salve uma cópia no seu Drive.
 3. Execute as primeiras células, suba apenas seu CSV e complete os dois TODOs. Rode a comparação e preencha a resposta.
 
-Todos os tempos em minutos, demandas e ligações são **simulados**. As cidades são reais. Cada rede tem 6 cidades, 3 candidatas e 8 ligações. Use Dijkstra com pesos positivos. Compare os 3 candidatos e os 3 pares; o segundo CD só se justifica se poupar pelo menos 15 min na média ponderada. Em empate de média, compare o pior tempo e depois a ordem alfabética. O modelo não estima custos reais nem considera capacidade.
+As cidades são reais, os tempos vêm de estimativas de viagem de carro, e as **demandas são simuladas**. Cada rede tem 6 cidades e 3 candidatas. Use Dijkstra com pesos positivos. Compare os 3 candidatos e os 3 pares; o segundo CD só se justifica se poupar pelo menos 15 min na média ponderada. Em empate de média, compare o pior tempo e depois a ordem alfabética. O modelo não estima custos reais nem considera capacidade.
+
+## Fonte e limites dos tempos
+
+Estimativas coletadas em 01/12/2026 pelo serviço de rotas de carro [FOSSGIS/OSRM](https://routing.openstreetmap.de/about.html), com dados © [contribuidores do OpenStreetMap](https://www.openstreetmap.org/copyright) ([corrigir o mapa](https://www.openstreetmap.org/fixthemap)). Pontos dos municípios: [Municípios Brasileiros](https://github.com/kelvins/Municipios-Brasileiros). Usamos a média dos tempos de ida e volta, arredondada ao minuto, para ter um único peso por ligação. A malha é um recorte didático: uma ligação pode percorrer várias estradas e, conforme a rota disponível, incluir travessia veicular. Não é previsão de trânsito, de tempo de caminhão nem de entrega porta a porta.
+
+No Amazonas, foram usados Rio Preto da Eva, Iranduba e Presidente Figueiredo no lugar de Parintins, Tefé e Coari, para trabalhar com um recorte rodoviário conectado sem depender de longas travessias.
 
 ## CSV por dupla
 - Dupla 01 · [BA](dados/01-BA.csv)

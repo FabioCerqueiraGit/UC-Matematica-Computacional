@@ -5,11 +5,11 @@ cidade,Rio Verde,,69,1,
 cidade,Catalão,,66,0,
 cidade,Itumbiara,,73,0,
 cidade,Jataí,,47,0,
-ligacao,Goiânia,Anápolis,,,41
-ligacao,Anápolis,Rio Verde,,,81
-ligacao,Rio Verde,Catalão,,,48
-ligacao,Catalão,Itumbiara,,,74
-ligacao,Itumbiara,Jataí,,,92
-ligacao,Goiânia,Rio Verde,,,61
-ligacao,Anápolis,Itumbiara,,,41
-ligacao,Rio Verde,Jataí,,,37
+ligacao,Goiânia,Anápolis,,,57
+ligacao,Anápolis,Rio Verde,,,230
+ligacao,Rio Verde,Catalão,,,371
+ligacao,Catalão,Itumbiara,,,182
+ligacao,Itumbiara,Jataí,,,259
+ligacao,Goiânia,Rio Verde,,,175
+ligacao,Anápolis,Itumbiara,,,200
+ligacao,Rio Verde,Jataí,,,71

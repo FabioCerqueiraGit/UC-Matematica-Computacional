@@ -5,11 +5,11 @@ cidade,Três Lagoas,,28,1,
 cidade,Corumbá,,106,0,
 cidade,Naviraí,,57,0,
 cidade,Aquidauana,,77,0,
-ligacao,Campo Grande,Dourados,,,34
-ligacao,Dourados,Três Lagoas,,,93
-ligacao,Três Lagoas,Corumbá,,,76
-ligacao,Corumbá,Naviraí,,,49
-ligacao,Naviraí,Aquidauana,,,34
-ligacao,Campo Grande,Três Lagoas,,,37
-ligacao,Campo Grande,Naviraí,,,34
-ligacao,Três Lagoas,Aquidauana,,,61
+ligacao,Campo Grande,Dourados,,,200
+ligacao,Dourados,Três Lagoas,,,382
+ligacao,Três Lagoas,Corumbá,,,602
+ligacao,Corumbá,Naviraí,,,592
+ligacao,Naviraí,Aquidauana,,,383
+ligacao,Campo Grande,Três Lagoas,,,286
+ligacao,Campo Grande,Naviraí,,,316
+ligacao,Três Lagoas,Aquidauana,,,390

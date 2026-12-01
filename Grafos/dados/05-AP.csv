@@ -5,11 +5,11 @@ cidade,Laranjal do Jari,,82,1,
 cidade,Oiapoque,,53,0,
 cidade,Porto Grande,,100,0,
 cidade,Tartarugalzinho,,80,0,
-ligacao,Macapá,Santana,,,77
-ligacao,Santana,Laranjal do Jari,,,82
-ligacao,Laranjal do Jari,Oiapoque,,,53
-ligacao,Oiapoque,Porto Grande,,,70
-ligacao,Porto Grande,Tartarugalzinho,,,51
-ligacao,Macapá,Laranjal do Jari,,,65
-ligacao,Santana,Porto Grande,,,98
-ligacao,Laranjal do Jari,Tartarugalzinho,,,78
+ligacao,Macapá,Santana,,,19
+ligacao,Santana,Laranjal do Jari,,,257
+ligacao,Laranjal do Jari,Oiapoque,,,718
+ligacao,Oiapoque,Porto Grande,,,438
+ligacao,Porto Grande,Tartarugalzinho,,,94
+ligacao,Macapá,Laranjal do Jari,,,256
+ligacao,Santana,Porto Grande,,,89
+ligacao,Laranjal do Jari,Tartarugalzinho,,,374

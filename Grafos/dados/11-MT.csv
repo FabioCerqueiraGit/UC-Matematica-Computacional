@@ -5,11 +5,11 @@ cidade,Sinop,,92,1,
 cidade,Sorriso,,20,0,
 cidade,Tangará da Serra,,98,0,
 cidade,Barra do Garças,,30,0,
-ligacao,Cuiabá,Rondonópolis,,,88
-ligacao,Rondonópolis,Sinop,,,91
-ligacao,Sinop,Sorriso,,,37
-ligacao,Sorriso,Tangará da Serra,,,40
-ligacao,Tangará da Serra,Barra do Garças,,,63
-ligacao,Cuiabá,Sinop,,,83
-ligacao,Rondonópolis,Tangará da Serra,,,36
-ligacao,Sinop,Barra do Garças,,,52
+ligacao,Cuiabá,Rondonópolis,,,211
+ligacao,Rondonópolis,Sinop,,,654
+ligacao,Sinop,Sorriso,,,83
+ligacao,Sorriso,Tangará da Serra,,,377
+ligacao,Tangará da Serra,Barra do Garças,,,720
+ligacao,Cuiabá,Sinop,,,453
+ligacao,Rondonópolis,Tangará da Serra,,,446
+ligacao,Sinop,Barra do Garças,,,863
